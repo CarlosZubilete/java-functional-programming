@@ -10,12 +10,12 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 
-# Maven build output (por si agregas un proyecto Maven)
+# Maven build output
 target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-# Gradle build output (por si agregas un proyecto Gradle)
+# Gradle build output
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
